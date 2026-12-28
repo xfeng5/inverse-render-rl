@@ -1,6 +1,8 @@
-# Inverse Render RL: 可验证的视觉物理推理玩具闭环
+# Inverse Render RL: 可验证的视觉物理推理最小原型
 
-这个项目是一个最小原型：从合成光影图反演矩形环状遮挡体参数，重新渲染并自动计算误差。它用来验证“像素 → 物理假设 → 重渲染 → 奖励”的闭环，不是完整 3D 逆渲染系统。
+这个项目是一个最小概念验证：从合成光影图反演矩形环状遮挡体参数，重新渲染并自动计算误差。用来验证“像素 → 物理假设 → 重渲染 → 奖励”的闭环，不是完整 3D 逆渲染系统。
+
+![demo](results/demo.png)
 
 ## 运行
 
@@ -13,7 +15,7 @@ python run_demo.py --n 20
 - results/demo.png：输入、重渲染、误差热力图
 - results/metrics.csv：benchmark 明细
 - results/summary.json：平均指标
-- data/synth/：合成场景与真值
+- data/synth/：合成场景与真值（本地运行生成）
 
 ## 当前 benchmark（5 scenes）
 
