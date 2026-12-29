@@ -4,7 +4,7 @@
 
 本项目当前包含一个轻量级概念验证原型（从光影图反演参数、重渲染并自动计算残差），并在此基础上扩展了**真实间接光影物理评测基准（Indirect-Light Physics Benchmark）与**多假设物理验算闭环的设计方案。
 
-[results/demo.png]
+<img src="results/demo.png" alt="demo" width="100%">
 
 ## 为什么做这件事
 
@@ -46,7 +46,7 @@ python run_demo.py --image your_photo.jpg
 
 ## 真实案例与物理溯源：为什么单图反演需要「多假设验算」
 
-[results/real_fit.png]
+<img src="results/real_fit.png" alt="real fit" width="100%">
 
 上图为当前 2.5D 简化原型在真实户外照片上的 OOD 拟合结果（`MSE = 0.0186`）。这组真实照片来自日常户外拍摄：
 
@@ -54,7 +54,7 @@ python run_demo.py --image your_photo.jpg
 * **光路几何反演（确定解）**：结合石柱右侧边缘的擦边直射光、底座外扩时亮斑向右下方的偏移，以及中下部圆弧线脚**上表面**的强反光带，可以严格反推出：太阳位于石柱**右后上方**，反射面位于石柱**右前上方**且大致竖直并正对石柱。
 * **实物源头（真值）**：右前方墙面上悬挂的一块\*\*「事業興」竖版书法画框\*\*（红木色立体倒角漆框 + 玻璃面板 + 浅色木纹底板黑墨字）。
 
-[results/source_frame.jpg]
+<img src="results/source_frame.jpg" alt="source frame" width="60%">
 
 ### 这个案例暴露的核心科学问题：单图逆渲染的病态多解性
 
