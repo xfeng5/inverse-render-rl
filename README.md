@@ -25,6 +25,8 @@ python run_demo.py --n 20
 
 ## 真实图片示意
 
+![real fit](results/real_fit.png)
+
 python run_demo.py --image your_photo.jpg
 
 真实图属于 OOD，建议先裁剪亮环区域。
