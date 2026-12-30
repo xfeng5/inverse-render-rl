@@ -1,0 +1,16 @@
+{
+  "single_frame_t0_mse": {
+    "true_3d_physics": 0.02292,
+    "reward_hacker_wrong_depth": 0.00063,
+    "naive_mse_winner": "reward_hacker_wrong_depth"
+  },
+  "counterfactual_t1_plus_20min": {
+    "true_3d_physics_mse": 0.02294,
+    "reward_hacker_mse": 0.0623,
+    "true_3d_physics_ncc_avg": 0.9981,
+    "reward_hacker_ncc_avg": 0.6908,
+    "true_3d_physics_grad_t1": 0.9756,
+    "reward_hacker_grad_t1": 0.2103,
+    "counterfactual_winner": "true_3d_physics"
+  }
+}
